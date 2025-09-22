@@ -1,0 +1,9 @@
+{
+  "name": "save-stats-every-tick",
+  "version": "0.1.0",
+  "title": "Save Stats Every Tick",
+  "author": "localleon",
+  "factorio_version": "2.0",
+  "description": "Saves game stats every tick to a file.",
+  "dependencies": []
+}

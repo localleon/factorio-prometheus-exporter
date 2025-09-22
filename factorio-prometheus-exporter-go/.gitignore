@@ -1,0 +1,28 @@
+# Binaries
+factorio-prometheus-exporter
+factorio-prometheus-exporter.exe
+
+# Go specific
+*.so
+*.dylib
+*.dll
+*.test
+*.out
+go.work
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test coverage
+coverage.out
